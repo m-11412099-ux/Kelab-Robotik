@@ -1,6 +1,5 @@
 # Sistem Pendaftaran (HTML + CSS)
 
-Sistem pendaftaran :
 - Laman utama untuk melihat aktiviti mingguan, projek robotik & penyertaan pertandingan
 - Halaman mendaftar untuk mengisi maklumat pendaftaran
 - Halaman senarai mengandungi nama-nama ahli
